@@ -1,0 +1,6 @@
+name: hereya/lambda-mcp-template
+version: 0.1.0
+description: "Full-stack MCP server template with PostgreSQL, S3 file storage, and MCP App UI"
+iac: cdk
+infra: aws
+visibility: public
