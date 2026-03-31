@@ -24,7 +24,6 @@ After each successful deployment, tell the user to add the MCP server as a conne
 ```bash
 npm run build        # Bundle UI (Vite) + handler (esbuild)
 npm run typecheck    # TypeScript type checking (no emit)
-npm run inspect      # Launch MCP Inspector
 ```
 
 ## Architecture
@@ -68,7 +67,6 @@ src/
 ├── handler.ts           # Lambda entry point
 ├── server.ts            # MCP server factory
 ├── secrets.ts           # Resolves SECRET_KEYS from AWS Secrets Manager
-├── dev-server.ts        # Local dev server with OAuth simulation
 ├── db.ts                # Aurora Data API wrapper (sql, initDb)
 ├── storage.ts           # S3 presigned URL helpers
 ├── tools/
