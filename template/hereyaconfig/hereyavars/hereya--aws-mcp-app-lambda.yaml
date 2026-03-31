@@ -1,0 +1,20 @@
+---
+profile: dev
+customDomain: ""
+oauthServerUrl: https://cloud.hereya.dev
+organizationId: ""
+timeout: "300"
+
+---
+profile: staging
+customDomain: ""
+oauthServerUrl: https://cloud.hereya.dev
+organizationId: ""
+timeout: "300"
+
+---
+profile: production
+customDomain: ""
+oauthServerUrl: https://cloud.hereya.dev
+organizationId: ""
+timeout: "300"
