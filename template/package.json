@@ -4,7 +4,7 @@
   "description": "MCP server with PostgreSQL, S3 file storage, and MCP App UI",
   "scripts": {
     "build:ui": "vite build",
-    "build:server": "esbuild src/handler.ts --bundle --platform=node --target=node22 --outfile=dist/handler.js --format=cjs",
+    "build:server": "esbuild src/handler.ts --bundle --platform=node --target=node22 --outfile=dist/handler.js --format=cjs && cp -r src/migrations dist/migrations",
     "build": "npm run build:ui && npm run build:server",
     "typecheck": "tsc --noEmit"
   },

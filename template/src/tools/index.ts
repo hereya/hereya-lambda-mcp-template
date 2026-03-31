@@ -3,17 +3,17 @@ import { registerAppTool, registerAppResource, RESOURCE_MIME_TYPE } from "@model
 import { z } from "zod";
 import * as fs from "node:fs";
 import * as path from "node:path";
-import { sql, initDb } from "../db.js";
+import { sql, runMigrations } from "../db.js";
 import { getUploadUrl, getDownloadUrl, deleteFile } from "../storage.js";
 
 const RESOURCE_URI = "ui://widget/todo-detail.html";
 
-let dbInitialized = false;
+let dbReady = false;
 
 async function ensureDb() {
-  if (!dbInitialized) {
-    await initDb();
-    dbInitialized = true;
+  if (!dbReady) {
+    await runMigrations();
+    dbReady = true;
   }
 }
 
